@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=78.1.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "filmscedsdk"
+version = "0.0.1"
+authors = [
+{ name="[Ngoume Cedric]" },
+]
+description = "Software Development Kit (SDK) for MovieLens API"
+requires-python = ">=3.9"
+classifiers = [
+"Development Status :: 3 - Alpha",
+"Programming Language :: Python :: 3",
+"License :: OSI Approved :: MIT License",
+"Operating System :: OS Independent",
+]
+dependencies = [
+'httpx>=0.28.1',
+'pydantic>=2.12.5',
+'backoff>=2.2.1',
+'pandas>=2.3.0',
+'python-dotenv',
+]
